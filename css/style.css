@@ -1,0 +1,431 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+	line-height: 1.6;
+    color: #FFFFFF;
+	
+
+}
+
+h1, h2, h3, h4, h5, .display-3, .card-title {
+    font-family: 'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+    font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+.lead, p {
+    font-family: 'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+}
+
+
+header {
+    background-color: #ffffff;
+	padding: 15px 0px;
+	padding-left: 0;
+	margin: 0;
+	
+}
+
+.navbar-brand{
+    max-width: 150px;
+    height: auto;
+	padding-left: 0;
+	background: #FFFFFF;
+
+}
+
+#navbar{
+    align-content: center;
+	margin-right: 50px;
+	
+	}
+
+#hero {
+    background-image: url("../img/Honduras_corazon.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 160px 0 120px;
+    color: #ffffff;
+	padding-top: 350px;
+    text-align: left;
+    position: relative;
+	min-height: 700px;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.45);
+	background-blend-mode: multiply;
+	
+}
+
+#hero-experiencias text-center{
+	padding-top: 5px;
+
+}
+/*.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}*/
+
+/*#hero .container {
+    position: relative;
+    z-index: 2;
+	padding: 1px 0px;
+}*/
+
+#hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.7);
+	
+}
+
+#hero p {
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.7);
+	
+}
+
+.btn, .btn2 {
+    background: #2a5940;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn {
+    padding: 16px 32px;
+    font-size: 18px;
+}
+
+.btn2 {
+    padding: 12px 28px;
+    font-size: 16px;
+}
+
+.btn:hover, .btn2:hover {
+    background: #2a5940;
+    transform: translateY(-3px);
+}
+
+
+#destinos {
+    padding: 80px 0;
+    background-color: #f8f9fa;
+}
+
+#destinos h2 {
+    font-size: 36px;
+    color: #2a5940;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 18px 10px;
+    text-align: center;
+    color: #2a5940;
+    font-size: 19px;
+}
+
+.icon{width: 60px;
+
+}
+
+#icono{text-align: center;
+	background-color: #2a5940;
+    color:#FFFFFF;
+	padding-top: 35px;
+	padding-bottom: 35px;
+	
+	  
+}
+
+.icono p{font-size:14px }
+
+#space{background-color: #FFFFFF;
+    padding: 500px;}
+
+
+footer {
+    background-color: #2a5940;
+    color:#ffffff;
+    text-align: center;
+    padding: 40px 0;
+    font-size: 14px;
+}
+
+
+
+.hero-destinos {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url("../img/honduras-monumento.jpg")center/cover no-repeat;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.hero-contacto {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url("../img/1134b1b9-73ae-46de-bb8f-e8bbe6270638.jpg")center/cover no-repeat;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+	}
+
+.destino-card {
+    transition: transform 0.3s ease;
+}
+
+.destino-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+}
+
+.hero-experiencias {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url("../img/fondito-experiencias.jpg")center/cover no-repeat;
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.experiencia-card {
+    transition: transform 0.3s ease;
+}
+
+.experiencia-card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn-custom {
+    background-color: #0a3d2a;
+    color: #fff;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #08301f;
+    color: #fff;
+}
+
+
+.hero-blog {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url("../img/portada-blog.jpg") center/cover no-repeat;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.blog-card {
+    transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+}
+
+.blog-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.blog-card h5,
+.blog-card h4 {
+    font-weight: 700;
+    color: #0a3d2a;
+    line-height: 1.4;
+}
+
+.hero-titulo {
+    font-size: 56px;
+    font-weight: 700;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.card-destino-marca {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-destino-marca:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-imagen-contenedor {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.card-imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-tag {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #b38a6a;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.card-destino-titulo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2a5940;
+    margin-bottom: 12px;
+}
+
+.card-destino-desc {
+    font-size: 14px;
+    color: #555555;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-precio-bloque {
+    border-top: 1px solid #eeeeee;
+}
+
+.precio-etiqueta-card {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #777777;
+    font-weight: 700;
+    display: block;
+}
+
+.precio-monto-card {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2a5940;
+    margin: 0;
+}
+
+.precio-monto-card span {
+    font-size: 12px;
+    font-weight: 300;
+    color: #777777;
+}
+
+.btn-card-accion {
+    background-color: #2a5940;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-card-accion:hover {
+    background-color: #1a3a29;
+    color: #ffffff;
+}
+
+button{
+    background-color: #2a5940;
+    color: #ffffff;
+    border: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+	margin-bottom: 40px;
+}
+
+fieldset div{
+    margin-bottom: 15px;
+	
+}
+
+legend {
+margin-top: 60px;
+font-weight: 700;	
+color: #2a5940;
+font-family: 'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;	
+}
+
+div {
+font-family: 'Inter', system-ui, -apple-system, Helvetica, Arial, sans-serif;
+	
+}
+
+.sty {
+color: #000000;
+	
+}
